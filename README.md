@@ -50,3 +50,7 @@ The project is developed and tested using Wokwi ESP32 Simulator.
 Author
 
 IoT Capstone Project
+## Project Links
+
+- Wokwi Simulation: https://wokwi.com/projects/484175829943694337
+- Adafruit IO Dashboard:https://io.adafruit.com/Vishwa_123A/dashboards/smart-light-monitoring-dashboard
